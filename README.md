@@ -23,7 +23,7 @@ that display. Browser interaction uses the AppleScript scripting bridge.
 ## Installation
 
 Download `PerSpaceLinkRouter-<version>.zip` from the
-[latest release](https://github.com/lubelski/PerSpaceLinkRouter/releases/latest),
+[latest release](https://github.com/structuralists/PerSpaceLinkRouter/releases/latest),
 or build `PerSpaceLinkRouter.xcodeproj` with Xcode. Local builds are ad-hoc signed
 with a stable designated requirement, so the Accessibility and Automation
 grants survive rebuilds. See CLAUDE.md for the trade-off.
