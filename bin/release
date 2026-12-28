@@ -64,7 +64,7 @@ export DEVELOPER_DIR=${DEVELOPER_DIR:-/Applications/Xcode.app/Contents/Developer
 notary_profile=${PERSPACELINKROUTER_NOTARY_PROFILE:-PerSpaceLinkRouter}
 notary_conf_default=$HOME/.appstoreconnect/notary.conf
 notary_conf=${NOTARY_CONF:-$notary_conf_default}
-repo_url=https://github.com/lubelski/PerSpaceLinkRouter
+repo_url=https://github.com/structuralists/PerSpaceLinkRouter
 public_key=$(cat "$root/bin/sparkle-public-key.txt" 2>/dev/null || true)
 # Outside build/release, so the build keeps the downloaded package between runs.
 packages_dir=$root/build/SourcePackages
